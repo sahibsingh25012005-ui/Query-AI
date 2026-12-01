@@ -152,10 +152,6 @@ The Streamlit application will open in your browser.
 - Results displayed in a Pandas DataFrame.
 - Basic SELECT-only query validation.
 
-## Project Demo
-
-## Project Screenshots
-
 ### 1. Application Interface
 
 ![Application Interface](Screenshots/Application%20Inteface%20with%20Question.png)
