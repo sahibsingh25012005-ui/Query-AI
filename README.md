@@ -154,10 +154,6 @@ The Streamlit application will open in your browser.
 
 ## Project Demo
 
-Add your application screenshots here:
-
-```markdown
-!
 ## Project Screenshots
 
 ### 1. Application Interface
@@ -169,7 +165,7 @@ Add your application screenshots here:
 ![Generated SQL Query and Returned DataFrame](Screenshots/Generated%20Query%20and%20Returned%20Dataframe.png)
 
 
-```
+
 
 ## Future Improvements
 
