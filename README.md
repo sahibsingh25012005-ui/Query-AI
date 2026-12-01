@@ -157,9 +157,17 @@ The Streamlit application will open in your browser.
 Add your application screenshots here:
 
 ```markdown
-!(https://github.com/sahibsingh25012005-ui/Query-AI/blob/main/Screenshots/Application%20Inteface%20with%20Question.png)
+!
+## Project Screenshots
 
-![Generated SQL Query with Output Dataframe](screenshots/generated_sql.png)
+### 1. Application Interface
+
+![Application Interface](Screenshots/Application%20Inteface%20with%20Question.png)
+
+### 2. Generated SQL Query and Returned DataFrame
+
+![Generated SQL Query and Returned DataFrame](Screenshots/Generated%20Query%20and%20Returned%20Dataframe.png)
+
 
 ```
 
